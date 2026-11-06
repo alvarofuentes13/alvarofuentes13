@@ -5,7 +5,7 @@
 ## 👋 ¡Hola! Soy Álvaro Fuentes
 
 🌱 **Actualmente aprendiendo**<br>
-Buenas prácticas en flujo de trabajo (CI/CD pipelines) y profundizando en Python.
+Buenas prácticas en flujo de trabajo (CI/CD pipelines) y profundizando en Python(Machine Learning).
 
 🤝 **Busco colaborar en**<br>
 Proyectos open source, donde pueda aprender y aportar.
